@@ -1,0 +1,53 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de respaldo
+*.bak
+*.backup
+
+# Archivos de configuración local
+.env
+.env.local
+.env.production
+
+# Archivos de dependencias (si en el futuro agregas npm/yarn)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos de build (si en el futuro agregas un build process)
+dist/
+build/
+
+# Archivos de cache
+.cache/
+.temp/
+
+# Archivos de servidor local
+*.pid
+*.port
+
+# Archivos de testing (si en el futuro agregas tests)
+coverage/
+.nyc_output/
+
+# Archivos de documentación generada
+docs/
+
+# Archivos de assets temporales
+temp/
+tmp/

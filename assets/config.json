@@ -1,0 +1,61 @@
+{
+  "siteAssets": {
+    "hero": {
+      "images": {
+        "main": "assets/images/hero/",
+        "description": "Imagen principal para el hero section"
+      },
+      "videos": {
+        "background": "assets/videos/hero/",
+        "description": "Video de fondo para el hero section"
+      }
+    },
+    "gallery": {
+      "images": {
+        "path": "assets/images/gallery/",
+        "description": "Imágenes para la galería"
+      },
+      "videos": {
+        "path": "assets/videos/events/",
+        "description": "Videos para la galería"
+      }
+    },
+    "about": {
+      "images": {
+        "profile": "assets/images/about/",
+        "description": "Foto de perfil para la sección Sobre Mí"
+      }
+    },
+    "music": {
+      "audio": {
+        "path": "assets/audio/music/",
+        "description": "Archivos de audio para la sección de música"
+      },
+      "videos": {
+        "path": "assets/videos/music/",
+        "description": "Videos musicales"
+      }
+    },
+    "events": {
+      "images": {
+        "path": "assets/images/events/",
+        "description": "Imágenes de eventos"
+      }
+    },
+    "logo": {
+      "path": "assets/images/logo/",
+      "description": "Logo oficial y elementos de marca"
+    }
+  },
+  "fileTypes": {
+    "images": [".jpg", ".jpeg", ".png", ".webp", ".svg"],
+    "videos": [".mp4", ".webm", ".ogv"],
+    "audio": [".mp3", ".wav", ".ogg"]
+  },
+  "recommendedSizes": {
+    "hero": "1920x1080px",
+    "gallery": "800x600px",
+    "profile": "400x400px",
+    "logo": "200x200px"
+  }
+}
